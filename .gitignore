@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment (start_luna.bat activates .\venv)
+venv/
+.venv/
+
+# Secrets. The orchestrator reads LUNA_OBSIDIAN_API_KEY from the environment.
+.env
+.env.*
+!.env.example
+
+# Reference audio and local weight caches. TTS expects a wav outside this tree.
+*.wav
+model_cache/

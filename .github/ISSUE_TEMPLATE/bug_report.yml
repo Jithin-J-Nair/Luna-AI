@@ -1,0 +1,46 @@
+name: Bug report
+description: A defect in the original Luna voice pipeline
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search open and closed issues first. One bug per issue.
+        Do not paste API keys, credentials, reference-audio transcripts of a private recording, or other personal data.
+        Vulnerability reports belong in GitHub Security Advisories (Report a vulnerability), not here.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: What you saw, including the script you ran.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. py -3.12 luna_orchestrator.py
+        2. Say "wake up Luna"
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version, Python version, GPU, and whether Ollama and the local TTS files were present. No personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Redact secrets before pasting. Orchestrator lines such as [startup], [whisper], [brain], and [pc] are useful.
+    validations:
+      required: false

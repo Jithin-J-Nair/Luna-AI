@@ -1,0 +1,38 @@
+name: Feature request
+description: A focused change to the original Luna repository
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Active development continues in Luna-AI-v5 (https://github.com/Jithin-J-Nair/Luna-AI-v5).
+        Open an issue here only when the change belongs in this original tree.
+        Claim the issue before you open a non-trivial pull request. One change per issue.
+        Do not include secrets or personal data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is hard or missing in the current code?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The smallest change that would address it. Name the file you expect to edit.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other approaches you considered.
+    validations:
+      required: false
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: New dependencies
+      description: List any package you would add. Leave empty if the change uses the current requirements only. New dependencies need discussion before a pull request.
+    validations:
+      required: false

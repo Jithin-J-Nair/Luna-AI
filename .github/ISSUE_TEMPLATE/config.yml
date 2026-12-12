@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability
+    url: https://github.com/Jithin-J-Nair/Luna-AI/security/advisories/new
+    about: Security reports go to a private GitHub Security Advisory. Do not open a public issue.
+  - name: Luna-AI-v5
+    url: https://github.com/Jithin-J-Nair/Luna-AI-v5
+    about: Active development continues in Luna-AI-v5. Open feature work there when it is about the current assistant.
